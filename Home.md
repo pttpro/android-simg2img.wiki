@@ -36,7 +36,7 @@ cd
 rm -r android-simg2img-master/ master.zip
 ```
 
-## Convert Sparse img to img
+## Convert Android sparse image to image
 
 ```bash
 simg2img system.img system.ext4.img
@@ -45,12 +45,12 @@ simg2img system.img system.ext4.img
 ## Mount image
 
 ```bash
-sudo mount -o loop,rw,sync system.img /mnt/system
-sudo umount /mnt/system
+sudo mount -o loop,rw,sync system.ext4.img /mnt/wsl
+sudo umount /mnt/wsl
 ```
 
-## Convert back to sparse img
+## Convert back to Android sparse image
 
 ```bash
-img2simg system.ext4.img system.img.bkp
+img2simg system.ext4.img system.img
 ```
