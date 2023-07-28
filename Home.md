@@ -42,11 +42,25 @@ rm -r android-simg2img-master/ master.zip
 simg2img system.img system.ext4.img
 ```
 
+## Allocate more space for modifications
+
+```bash
+fallocate -l XG system.ext4.img
+resize2fs system.ext4.img XG
+```
+
 ## Mount image
 
 ```bash
-sudo mount -o loop,rw,sync system.ext4.img /mnt/wsl
+sudo mount -t ext4 -o loop system.ext4.img /mnt/wsl
 sudo umount /mnt/wsl
+```
+
+## Shrink image and check for errors
+
+```bash
+e2fsck -yf system.ext4.img
+resize2fs -M system.ext4.img
 ```
 
 ## Convert back to Android sparse image
