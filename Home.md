@@ -1,3 +1,5 @@
+# Windows
+
 ## Download android-simg2img source code
 
 Dependencies:
@@ -28,4 +30,10 @@ sudo mv simg2img img2simg /bin/
 ```bash
 cd
 rm -r android-simg2img-master/ master.zip
+```
+
+# Mac OS
+
+```bash
+brew install simg2img
 ```
