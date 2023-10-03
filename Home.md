@@ -37,3 +37,9 @@ rm -r android-simg2img-master/ master.zip
 ```bash
 brew install simg2img
 ```
+
+# Ubuntu
+
+```bash
+sudo apt install android-sdk-libsparse-utils
+```
